@@ -1,7 +1,7 @@
 import { GraduationCap, Award, Users, ExternalLink, ShieldCheck, Download } from 'lucide-react';
 import SpotlightCard from './reactbits/SpotlightCard';
 import BlurText from './reactbits/BlurText';
-import { certifications, education, volunteering } from '../data/portfolioData';
+import { certifications, education, profileData, volunteering } from '../data/portfolioData';
 
 export default function Resume({ onDownloadCv }) {
   return (
@@ -160,7 +160,7 @@ export default function Resume({ onDownloadCv }) {
         </button>
 
         <a
-          href="/Md_Israfil_Alam_CV.pdf"
+          href={profileData.cvUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] px-5 py-3 text-xs font-semibold text-slate-200 transition-all hover:border-violet-400/60 hover:text-white"

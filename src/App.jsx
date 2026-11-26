@@ -8,6 +8,7 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Resume from './components/Resume';
 import Contact from './components/Contact';
+import { profileData } from './data/portfolioData';
 
 export default function App() {
   const [toastMessage, setToastMessage] = useState('');
@@ -30,12 +31,12 @@ export default function App() {
 
   const handleDownloadCv = () => {
     const link = document.createElement('a');
-    link.href = '/Md_Israfil_Alam_CV.pdf';
-    link.download = 'Md_Israfil_Alam_CV.pdf';
+    link.href = profileData.cvUrl;
+    link.download = profileData.cvFilename;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
-    showToast('Downloading Md_Israfil_Alam_CV.pdf...');
+    showToast(`Downloading ${profileData.cvFilename}...`);
   };
 
   return (

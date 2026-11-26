@@ -80,7 +80,7 @@ export default function Contact({ onCopyEmail, onNotify }) {
                 </p>
                 <div className="flex items-center gap-3">
                   <img
-                    src="/images/Rabby.png"
+                    src={profileData.aboutPhotoSrc}
                     alt={profileData.fullName}
                     className="h-9 w-9 rounded-full border border-violet-500/40 bg-violet-950/60 object-cover object-[71%_top]"
                   />

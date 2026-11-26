@@ -5,6 +5,9 @@
  * with an API / database / CMS fetch in the future.
  */
 
+export const withBase = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export const profileData = {
   brandName: 'Israfil',
   badge: "I'M A SOFTWARE DEVELOPER",
@@ -32,10 +35,10 @@ export const profileData = {
   facebookUrl: 'https://www.facebook.com/mdisrafil.alam.18400',
   instagramUrl:
     'https://www.instagram.com/i_am_rabby77?hvrq=Nzhka3RiZWpkazJl&utm_source=qr',
-  cvUrl: '/Md_Israfil_Alam_CV.pdf',
+  cvUrl: withBase('Md_Israfil_Alam_CV.pdf'),
   cvFilename: 'Md_Israfil_Alam_CV.pdf',
-  portraitSrc: '/images/about-photo.jpg',
-  aboutPhotoSrc: '/images/Rabby.png',
+  portraitSrc: withBase('images/about-photo.jpg'),
+  aboutPhotoSrc: withBase('images/Rabby.png'),
   codeSnippet: {
     name: 'Md. Israfil Alam',
     skills: ['Java', 'JavaScript', 'React'],
@@ -55,10 +58,10 @@ export const navLinks = [
 export const heroTechBadges = [
   { label: 'HTML5', short: '5', bg: 'bg-orange-600/90', text: 'text-white' },
   { label: 'CSS3', short: '3', bg: 'bg-blue-600/90', text: 'text-white' },
-  { label: 'JavaScript', short: 'JS', bg: 'bg-amber-400', text: 'text-slate-950', icon: '/images/icons/js.png' },
-  { label: 'React', short: 'Re', bg: 'bg-sky-500/20', text: 'text-sky-400', icon: '/images/icons/react.png' },
-  { label: 'Node.js', short: 'No', bg: 'bg-emerald-500/20', text: 'text-emerald-400', icon: '/images/icons/nodejs.png' },
-  { label: 'MongoDB', short: 'DB', bg: 'bg-green-500/20', text: 'text-green-400', icon: '/images/icons/mongo.png' },
+  { label: 'JavaScript', short: 'JS', bg: 'bg-amber-400', text: 'text-slate-950', icon: withBase('images/icons/js.png') },
+  { label: 'React', short: 'Re', bg: 'bg-sky-500/20', text: 'text-sky-400', icon: withBase('images/icons/react.png') },
+  { label: 'Node.js', short: 'No', bg: 'bg-emerald-500/20', text: 'text-emerald-400', icon: withBase('images/icons/nodejs.png') },
+  { label: 'MongoDB', short: 'DB', bg: 'bg-green-500/20', text: 'text-green-400', icon: withBase('images/icons/mongo.png') },
   { label: 'Java', short: 'Jv', bg: 'bg-rose-500/20', text: 'text-rose-300' },
   { label: 'Git', short: 'Git', bg: 'bg-orange-500/20', text: 'text-orange-400' },
 ];
@@ -92,12 +95,12 @@ export const aboutStats = [
 
 export const skillBars = [
   { name: 'HTML5 & CSS3', level: 92, tag: '5', color: 'from-orange-500 to-amber-400' },
-  { name: 'React.js', level: 84, tag: 'Re', icon: '/images/icons/react.png', color: 'from-violet-500 to-indigo-500' },
-  { name: 'Node.js', level: 78, tag: 'No', icon: '/images/icons/nodejs.png', color: 'from-violet-500 to-indigo-500' },
+  { name: 'React.js', level: 84, tag: 'Re', icon: withBase('images/icons/react.png'), color: 'from-violet-500 to-indigo-500' },
+  { name: 'Node.js', level: 78, tag: 'No', icon: withBase('images/icons/nodejs.png'), color: 'from-violet-500 to-indigo-500' },
 
-  { name: 'JavaScript', level: 88, tag: 'JS', icon: '/images/icons/js.png', color: 'from-violet-500 to-indigo-500' },
+  { name: 'JavaScript', level: 88, tag: 'JS', icon: withBase('images/icons/js.png'), color: 'from-violet-500 to-indigo-500' },
   { name: 'Tailwind CSS', level: 90, tag: 'TW', color: 'from-violet-500 to-indigo-500' },
-  { name: 'MongoDB', level: 76, tag: 'DB', icon: '/images/icons/mongo.png', color: 'from-violet-500 to-indigo-500' },
+  { name: 'MongoDB', level: 76, tag: 'DB', icon: withBase('images/icons/mongo.png'), color: 'from-violet-500 to-indigo-500' },
 
   { name: 'Java & OOP', level: 88, tag: 'Jv', color: 'from-violet-500 to-indigo-500' },
   { name: 'C / C++', level: 84, tag: 'C++', color: 'from-violet-500 to-indigo-500' },
@@ -125,7 +128,7 @@ export const projects = [
     shortDesc: 'Enterprise UI/UX dashboard for AI fairness & bias mitigation',
     category: 'UI/UX Design',
     role: 'UI/UX Designer • Academic Course Project',
-    thumbnail: '/images/projects/equiguard-ai.png',
+    thumbnail: withBase('images/projects/equiguard-ai.png'),
     liveUrl: 'https://alam43.github.io/Algorithmic-Bias-Audit-Dashboard/',
     githubUrl:
       'https://github.com/alam43/Algorithmic-Bias-Audit-Dashboard-Assignment',
@@ -158,7 +161,7 @@ export const projects = [
     shortDesc: 'Interactive educational platform for English vocabulary & lessons',
     category: 'Web & Frontend',
     role: 'Frontend Developer • Web Application',
-    thumbnail: '/images/projects/english-janala.png',
+    thumbnail: withBase('images/projects/english-janala.png'),
     liveUrl: 'https://alam43.github.io/English-Janala/',
     githubUrl: 'https://github.com/alam43/English-Janala',
     previewTheme: 'from-[#141b36] via-[#0f162e] to-[#090c18]',
@@ -190,7 +193,7 @@ export const projects = [
     shortDesc: 'Zero-dependency scheduling app with Day/Week/Month/Year views',
     category: 'Web & Frontend',
     role: 'Web Developer • Vanilla JS App',
-    thumbnail: '/images/projects/multi-view-calendar.png',
+    thumbnail: withBase('images/projects/multi-view-calendar.png'),
     githubUrl: 'https://github.com/alam43/Responsive-calender',
     previewTheme: 'from-[#101c28] via-[#0d1421] to-[#080a14]',
     summary:
@@ -330,13 +333,13 @@ export const socialLinks = [
   {
     name: 'Facebook',
     href: 'https://www.facebook.com/mdisrafil.alam.18400',
-    icon: '/images/icons/facebook.png',
+    icon: withBase('images/icons/facebook.png'),
     external: true,
   },
   {
     name: 'Instagram',
     href: 'https://www.instagram.com/i_am_rabby77?hvrq=Nzhka3RiZWpkazJl&utm_source=qr',
-    icon: '/images/icons/insta.png',
+    icon: withBase('images/icons/insta.png'),
     external: true,
   },
 ];
